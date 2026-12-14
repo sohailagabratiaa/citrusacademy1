@@ -1,0 +1,6 @@
+{
+  "name": "أكاديمية الموالح - دورة الموالح الشاملة",
+  "description": "دورة الموالح الشاملة – سر الـ30 طن للفدان مع د. أنور عبد العزيز درهاب. دليل الإدارة الاحترافية لمزارع الموالح من التأسيس إلى التصدير.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
